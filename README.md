@@ -26,7 +26,7 @@ This application presents a data-driven narrative about supply chain networks, s
 
 ```bash
 # Clone the repository
-git clone https://github.com/YOUR_USERNAME/supply-chain-story.git
+git clone https://github.com/ronalkobi/supply-chain-story.git
 
 # Navigate to project directory
 cd supply-chain-story
@@ -149,6 +149,7 @@ This project fulfills all requirements for the Interactive Data Visualization fi
 2. **Push your code to GitHub**
 
 ```bash
+git init
 # Add all files to git
 git add .
 
